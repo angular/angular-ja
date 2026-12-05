@@ -1,4 +1,4 @@
-# DevToolsの概要 {#devtools-overview}
+# DevToolsの概要
 
 Angular DevToolsは、Angularアプリケーションのデバッグとプロファイリング機能を提供するブラウザ拡張機能です。
 

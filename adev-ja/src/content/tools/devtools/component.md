@@ -1,4 +1,4 @@
-# コンポーネントツリーの検査 {#inspect-the-component-tree}
+# コンポーネントツリーの検査
 
 ## アプリケーションのデバッグ {#debug-your-application}
 

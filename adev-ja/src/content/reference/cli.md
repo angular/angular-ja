@@ -6,7 +6,7 @@
 | [`analytics`](cli/analytics)       |            | Angular CLI の利用状況メトリクスの収集を設定します。                                                    |
 | [`build`](cli/build)               | `b`        | Angular アプリケーションまたはライブラリを指定された出力パスの dist/ という名前の出力ディレクトリにコンパイルします。 |
 | [`cache`](cli/cache)               |            | 永続ディスクキャッシュを設定し、キャッシュ統計情報を取得します。                                            |
-| [`completion`](cli/completion)     |            | ターミナルで Angular CLI の自動補完を設定してください。                                                      |
+| [`completion`](cli/completion)     |            | ターミナルで Angular CLI の自動補完を設定します。                                                        |
 | [`config`](cli/config)             |            | ワークスペースの angular.json ファイルにある Angular 設定値を取得または設定します。                |
 | [`deploy`](cli/deploy)             |            | 指定したプロジェクトまたはワークスペースのデフォルトプロジェクトに対して、デプロイビルダーを呼び出します。           |
 | [`e2e`](cli/e2e)                   | `e`        | Angular アプリケーションをビルド・デプロイし、エンドツーエンドテストを実行します。                                     |

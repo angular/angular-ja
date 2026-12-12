@@ -1,21 +1,21 @@
-# CLI Reference
+# CLI リファレンス 
 
-| Command                            | Alias      | Description                                                                                               |
+| コマンド                            | 別名       | 説明                                                                                               |
 | :--------------------------------- | :--------- | :-------------------------------------------------------------------------------------------------------- |
-| [`add`](cli/add)                   |            | Adds support for an external library to your project.                                                     |
-| [`analytics`](cli/analytics)       |            | Configures the gathering of Angular CLI usage metrics.                                                    |
-| [`build`](cli/build)               | `b`        | Compiles an Angular application or library into an output directory named dist/ at the given output path. |
-| [`cache`](cli/cache)               |            | Configure persistent disk cache and retrieve cache statistics.                                            |
-| [`completion`](cli/completion)     |            | Set up Angular CLI autocompletion for your terminal.                                                      |
-| [`config`](cli/config)             |            | Retrieves or sets Angular configuration values in the angular.json file for the workspace.                |
-| [`deploy`](cli/deploy)             |            | Invokes the deploy builder for a specified project or for the default project in the workspace.           |
-| [`e2e`](cli/e2e)                   | `e`        | Builds and serves an Angular application, then runs end-to-end tests.                                     |
-| [`extract-i18n`](cli/extract-i18n) |            | Extracts i18n messages from source code.                                                                  |
-| [`generate`](cli/generate)         | `g`        | Generates and/or modifies files based on a schematic.                                                     |
-| [`lint`](cli/lint)                 |            | Runs linting tools on Angular application code in a given project folder.                                 |
-| [`new`](cli/new)                   | `n`        | Creates a new Angular workspace.                                                                          |
-| [`run`](cli/run)                   |            | Runs an Architect target with an optional custom builder configuration defined in your project.           |
-| [`serve`](cli/serve)               | `s`, `dev` | Builds and serves your application, rebuilding on file changes.                                           |
-| [`test`](cli/test)                 | `t`        | Runs unit tests in a project.                                                                             |
-| [`update`](cli/update)             |            | Updates your workspace and its dependencies. See the [Update Guide](/update-guide).                       |
-| [`version`](cli/version)           | `v`        | Outputs Angular CLI version.                                                                              |
+| [`add`](cli/add)                   |            | プロジェクトに外部ライブラリのサポートを追加します。                                                     |
+| [`analytics`](cli/analytics)       |            | Angular CLI の利用状況メトリクスの収集を設定します。                                                    |
+| [`build`](cli/build)               | `b`        | Angular アプリケーションまたはライブラリを指定された出力パスの dist/ という名前の出力ディレクトリにコンパイルします。 |
+| [`cache`](cli/cache)               |            | 永続ディスクキャッシュを設定し、キャッシュ統計情報を取得します。                                            |
+| [`completion`](cli/completion)     |            | ターミナルで Angular CLI の自動補完を設定します。                                                        |
+| [`config`](cli/config)             |            | ワークスペースの angular.json ファイルにある Angular 設定値を取得または設定します。                |
+| [`deploy`](cli/deploy)             |            | 指定したプロジェクトまたはワークスペースのデフォルトプロジェクトに対して、デプロイビルダーを呼び出します。           |
+| [`e2e`](cli/e2e)                   | `e`        | Angular アプリケーションをビルド・デプロイし、エンドツーエンドテストを実行します。                                     |
+| [`extract-i18n`](cli/extract-i18n) |            | ソースコードから i18n メッセージを抽出します。                                                                  |
+| [`generate`](cli/generate)         | `g`        | schematic に基づいてファイルを生成およびまたは修正する。                                                    |
+| [`lint`](cli/lint)                 |            | 指定したプロジェクトフォルダ内の Angular アプリケーションコードに対して lint ツールを実行します。                                 |
+| [`new`](cli/new)                   | `n`        | 新しい Angular ワークスペースを作成します。                                                                          |
+| [`run`](cli/run)                   |            | プロジェクトで定義されたオプションのカスタムビルダー設定を用いて、Architect ターゲットを実行します。           |
+| [`serve`](cli/serve)               | `s`, `dev` | アプリケーションをビルドして提供し、ファイル変更時に再ビルドを行います。                                           |
+| [`test`](cli/test)                 | `t`        | プロジェクトでユニットテストを実行します。                                                                             |
+| [`update`](cli/update)             |            | ワークスペースとその依存関係を更新します。[アップデートガイド](/update-guide)をご覧ください。                    |
+| [`version`](cli/version)           | `v`        | Angular CLIのバージョンを出力します。                                                                              |

@@ -356,7 +356,7 @@ The following configurations MUST use fixed values, NOT dynamic generation:
 ### Content structure
 
 - `adev-ja/src/content/`: main documentation content
-- `adev-ja/src/app/sub-navigation-data.ts`: navigation configuration
+- `adev-ja/src/app/routing/sub-navigation-data.ts`: navigation configuration
 - `adev-ja/shared-docs/components/`: shared UI component translations
 
 ## Important Development Notes
